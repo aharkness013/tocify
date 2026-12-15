@@ -24,7 +24,10 @@ papers you most want to see. Plain language is fine. For example:
 
 Delete the line below and write yours in its place.
 -->
-Replace this paragraph with 3 to 5 sentences describing your research.
+- Clinical psychology sleep research with a focus on behavioral sleep treatment.
+- I have an interest in sleep wearables and sleep technology.
+- A focus on mood and affective disorders, with an emphasis on bipolar disorder and suicidality.
+- I am interested in intraindividual variability and markers of suicidality.
 
 ## Journals
 
@@ -32,4 +35,6 @@ Replace this paragraph with 3 to 5 sentences describing your research.
 Your highest-priority journals, one per line. Full names are fine. Spelling matters:
 each one is looked up in PubMed. Delete the example line below.
 -->
-- Replace with a journal name
+- Journal of Affective Disorders
+- Nature
+- SLEEP
